@@ -1,5 +1,17 @@
 [
   {
+    "title": "The Engineer Who Leaves the Building: Why Forward Deployed Engineering Is AI’s Most Important New…",
+    "pubDate": "Wed, 04 Nov 2026 15:30:23 GMT",
+    "link": "https://lakshithaa.medium.com/the-engineer-who-leaves-the-building-why-forward-deployed-engineering-is-ais-most-important-new-c9e2a50d7d4b?source=rss-bd24d7a9a1d9------2",
+    "thumbnail": "https://cdn-images-1.medium.com/max/1024/1*SU3oDeR7N1-yTYwk_Q1OsQ.png",
+    "description": "The Engineer Who Leaves the Building: Why Forward Deployed Engineering Is AI’s Most Important New DisciplineWhat Forward Deployed Engineers actually do, why Pal…",
+    "categories": [
+      "artificial-intelligence",
+      "enterprise-technology",
+      "software-engineering"
+    ]
+  },
+  {
     "title": "Design the Process, Not the Prompt: Inside the BMAD Method for AI-Assisted Development",
     "pubDate": "Thu, 15 Oct 2026 12:31:02 GMT",
     "link": "https://lakshithaa.medium.com/design-the-process-not-the-prompt-inside-the-bmad-method-for-ai-assisted-development-10f39439d6c9?source=rss-bd24d7a9a1d9------2",
@@ -33,18 +45,6 @@
       "rags",
       "azur",
       "docker"
-    ]
-  },
-  {
-    "title": "Mastering SOLID Principles: Writing Clean, Maintainable Code with Practical Examples",
-    "pubDate": "Mon, 04 Aug 2025 15:22:57 GMT",
-    "link": "https://lakshithaa.medium.com/mastering-solid-principles-writing-clean-maintainable-code-with-practical-examples-526ecbbb3553?source=rss-bd24d7a9a1d9------2",
-    "thumbnail": "https://cdn-images-1.medium.com/max/1024/1*dm3v_NmkQQjjKY40Kmv39Q.png",
-    "description": "💭Picture this: It’s a late-night deployment. Production is down, and you’re staring at a 500-line file packed with everything from database calls to email noti…",
-    "categories": [
-      "software-architecture",
-      "solid-principles",
-      "clean-code"
     ]
   }
 ]
